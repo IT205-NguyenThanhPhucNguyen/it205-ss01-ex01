@@ -1,0 +1,20 @@
+
+ten = input("Tên bệnh nhân: ")
+gioi_tinh = input("Giới tính: ")
+nam_sinh = int(input("Năm sinh: "))
+sdt = input("Số điện thoại: ")
+email = input("Email: ")
+trieu_chung = input("Triệu chứng: ")
+chi_phi = float(input("Chi phí khám: "))
+
+ma_bn = "BN" + str(nam_sinh) + str(random.randint(100, 999))
+
+print("Thẻ Bệnh Nhân")
+print("Mã BN:", ma_bn)
+print("Tên:", ten, type(ten))
+print("Giới tính:", gioi_tinh, type(gioi_tinh))
+print("Năm sinh:", nam_sinh, type(nam_sinh))
+print("SĐT:", sdt, type(sdt))
+print("Email:", email, type(email))
+print("Triệu chứng:", trieu_chung, type(trieu_chung))
+print("Chi phí:", chi_phi, "VND", type(chi_phi))
